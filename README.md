@@ -15,7 +15,7 @@ A [Nexus](https://raidcore.gg/Nexus) addon for Guild Wars 2 that keeps text shar
 
 In Nexus → Addons → Scruffy FontKit:
 
-1. Choose **Game font** for sharp text with DPI Scaling, or **My font** and a font file.
+1. Choose **Game font** for sharp text with DPI Scaling, or **My font** and a **Main font** file, which is used for all text. With My font you can also choose a **Serif font (optional)**: it is used instead of the main font where the game draws text in a serif style, such as titles, buttons, skill names and the map loading screen, for letters and numbers as well as Chinese.
 2. Click **Build font pack**. It takes a few minutes and is used without a restart.
 
 Letters keep the original size, and Chinese characters are never smaller than the original. Build again after changing the Windows display scale, or when the addon asks you to.
@@ -25,7 +25,7 @@ On the Chinese (CN) client, the options also offer 4 interface sizes; see [the C
 ## Known issues
 
 - Icons and other UI images stay blurry.
-- With My font, bold and serif text use that same font.
+- With My font, bold text uses that same font.
 - From a font collection (`.ttc`), only the first font is used.
 
 ## Reporting problems
