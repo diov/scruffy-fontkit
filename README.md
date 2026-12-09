@@ -20,6 +20,8 @@ In Nexus → Addons → Scruffy FontKit:
 
 Letters keep the original size, and Chinese characters are never smaller than the original. Build again after changing the Windows display scale, or when the addon asks you to.
 
+With My font, **Combat numbers in this font too (experimental)** also draws the damage, healing and XP numbers that float above characters in the serif font, or in the main font when there is none, to match the floating words. A game update may stop it from working; the numbers then stay original.
+
 On the Chinese (CN) client, the options also offer 4 interface sizes; see [the Chinese README](README.zh-CN.md#国服界面大小-4-档).
 
 ## Known issues
